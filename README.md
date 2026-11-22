@@ -22,6 +22,9 @@ The button at each attachment and the settings:
 
 ![Settings of PDF2Text](pics/screenshots/4-settings.png)
 
+The same screenshots with the German user interface (GLPI and plugin in German, German demo
+documents) are in [pics/screenshots/de/](pics/screenshots/de/).
+
 ## How it works
 
 - Every time a PDF, DOCX or ODT file is linked to a ticket, change or problem, the plugin reads
