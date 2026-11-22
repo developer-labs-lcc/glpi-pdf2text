@@ -3,6 +3,9 @@
 ## Unreleased
 
 - Japanese: the file formats are written DOCX and ODT in upper case, as in the other languages.
+- Supported GLPI versions: every 11.x and 12.x (catalog `^11.0` and `^12.0` instead of only 11.0.x
+  and 12.0.x); GLPI 13 is refused until a release has been tested with it (`setup.php`: maximum
+  `12.99.99`).
 - Author written "Developer Labs LLC & AI".
 
 ## 1.0.2

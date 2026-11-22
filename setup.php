@@ -6,9 +6,9 @@
  * @link      https://developer-labs.com/en/glpi-development/
  * @copyright Developer Labs LLC
  * @license   GPL-3.0-or-later – see LICENSE
- * @version   1.3.1
+ * @version   1.3.2
  * @created   2026-10-22
- * @changed   2026-11-20
+ * @changed   2026-11-22
  */
 
 use Glpi\Plugin\Hooks;
@@ -22,9 +22,14 @@ use function Safe\filemtime;
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
 define('PLUGIN_PDF2TEXT_VERSION', '1.0.2');
 
-// Minimal GLPI version, inclusive. No upper bound on purpose (tested with GLPI 11 and 12).
+// Supported GLPI versions: all of the last two major versions (11.x and 12.x), the ones the
+// plugin is tested with. Minimum inclusive, maximum exclusive: GLPI accepts a version only if
+// it is lower than the maximum, so 12.99.99 lets in every 12.x and keeps out GLPI 13
+// (also its pre-releases like 13.0.0-dev).
 /** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
 define('PLUGIN_PDF2TEXT_MIN_GLPI', '11.0.0');
+/** @phpstan-ignore theCodingMachineSafe.function (safe to assume this isn't already defined) */
+define('PLUGIN_PDF2TEXT_MAX_GLPI', '12.99.99');
 
 // GLPI only autoloads the plugin's own classes (src/); libraries installed with Composer
 // (the PDF parser) need the plugin's vendor autoloader. Missing vendor/ is reported by
@@ -106,6 +111,7 @@ function plugin_version_pdf2text(): array
         'requirements' => [
             'glpi' => [
                 'min' => PLUGIN_PDF2TEXT_MIN_GLPI,
+                'max' => PLUGIN_PDF2TEXT_MAX_GLPI,
             ],
             'php' => [
                 'min' => '8.2',

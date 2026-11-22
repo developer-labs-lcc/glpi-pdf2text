@@ -120,7 +120,9 @@ is read again after 15 minutes.
 
 ## Requirements
 
-- GLPI 11.0 or later (tested with 11.0.9 and 12.0.0)
+- GLPI 11.x or 12.x (tested with 11.0.9 and 12.0.0). The plugin supports the last two major
+  versions of GLPI: every version within them, but not the next major version (GLPI 13) until a
+  release of the plugin has been tested with it
 - PHP 8.2 or later; for Word and OpenDocument the PHP extensions `zip` and `dom` (both usually
   installed; the configuration page warns if they are missing)
 - Recommended: `pdftotext` (`apt install poppler-utils` / `dnf install poppler-utils`)
@@ -241,8 +243,11 @@ Code style and static analysis follow Teclib's plugin template. They need the pl
 ### Release
 
 1. Raise the version in `setup.php` (`PLUGIN_PDF2TEXT_VERSION`), add it to `pdf2text.xml`
-   (a new `<version>` with `<num>`, one `<compatibility>` per GLPI major version, e.g.
-   `~11.0.0` and `~12.0.0`, and `<download_url>`) and describe it in `CHANGELOG.md`.
+   (a new `<version>` with `<num>`, one `<compatibility>` per supported GLPI major version –
+   the last two, e.g. `^11.0` and `^12.0`, meaning every 11.x and 12.x – and `<download_url>`).
+   For a new GLPI major version, test the plugin with it, then move the range in both places:
+   `<compatibility>` in `pdf2text.xml` and `PLUGIN_PDF2TEXT_MIN_GLPI` / `PLUGIN_PDF2TEXT_MAX_GLPI`
+   in `setup.php` (e.g. `12.0.0` / `13.99.99` for 12.x and 13.x) and describe it in `CHANGELOG.md`.
 2. Commit everything, then run `tools/release.sh` on the host (needs git): it writes
    `dist/source-<version>.tar` from the committed files of HEAD (never other files lying in the
    directory) and refuses a working tree with uncommitted changes. Then run `tools/release.sh`
