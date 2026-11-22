@@ -50,16 +50,16 @@ msgid "Method in use"
 msgstr "利用する方式"
 
 msgid "When a PDF, Word (DOCX) or OpenDocument (ODT) file is attached to a ticket, change or problem (by mail, form or API), its text is added as a followup, so it can be read and searched without opening the file. A file attached again to the same ticket adds no second followup. Scanned PDFs without a text layer are skipped."
-msgstr "PDF、Word (docx) または OpenDocument (odt) ファイルをチケット、変更または問題に ( メール、フォームまたは API 経由で ) 添付すると、その本文をフォローとして追加します。ファイルを開かずに読んだり検索したりできるようになります。同じチケットに再度ファイルを添付しても、2つ目のフォローを追加することはありません。スキャンで作成した PDF のうち、テキストレイヤーのないものはスキップします。"
+msgstr "PDF、Word (DOCX) または OpenDocument (ODT) ファイルをチケット、変更または問題に ( メール、フォームまたは API 経由で ) 添付すると、その本文をフォローとして追加します。ファイルを開かずに読んだり検索したりできるようになります。同じチケットに再度ファイルを添付しても、2つ目のフォローを追加することはありません。スキャンで作成した PDF のうち、テキストレイヤーのないものはスキップします。"
 
 msgid "Read these file types"
 msgstr "読み取るファイル形式"
 
 msgid "Word (DOCX)"
-msgstr "Word (docx)"
+msgstr "Word (DOCX)"
 
 msgid "OpenDocument text (ODT)"
-msgstr "OpenDocument テキスト (odt)"
+msgstr "OpenDocument テキスト (ODT)"
 
 msgid "Word and OpenDocument files need the PHP extensions zip and dom, which are missing on this server."
 msgstr "Word と OpenDocument のファイルには zip と dom の PHP 拡張が必要ですが、このサーバーにはありません。"

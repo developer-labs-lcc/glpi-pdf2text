@@ -1,5 +1,9 @@
 # Changelog
 
+## Unreleased
+
+- Japanese: the file formats are written DOCX and ODT in upper case, as in the other languages.
+
 ## 1.0.2
 
 - Japanese translation (`ja_JP`), contributed by INOUE Daisuke (pull request #2), with the terms of
