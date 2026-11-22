@@ -100,7 +100,7 @@ function plugin_version_pdf2text(): array
     return [
         'name'         => 'PDF2Text',
         'version'      => PLUGIN_PDF2TEXT_VERSION,
-        'author'       => 'AI & Developer Labs LLC',
+        'author'       => 'Developer Labs LLC & AI',
         'license'      => 'GPL-3.0-or-later',
         'homepage'     => 'https://developer-labs.com/en/glpi-development/',
         'requirements' => [

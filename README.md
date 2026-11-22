@@ -287,6 +287,6 @@ own version, starting with 1.0.0):
 
 ## License
 
-Author: AI & Developer Labs LLC
+Author: Developer Labs LLC & AI
 
 GPL-3.0-or-later, see [LICENSE](LICENSE). © Developer Labs LLC

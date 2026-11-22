@@ -3,6 +3,7 @@
 ## Unreleased
 
 - Japanese: the file formats are written DOCX and ODT in upper case, as in the other languages.
+- Author written "Developer Labs LLC & AI".
 
 ## 1.0.2
 
